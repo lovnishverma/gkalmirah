@@ -50,6 +50,7 @@ Detailed documentation is available in [`docs/`](./docs/):
 - [Technical Implementation](./docs/technical-implementation.md)
 - [Automated Order PDF & Email Workflow](./docs/order-pdf-workflow.md)
 - [Development Notes & Verification](./docs/development-notes.md)
+- [UpdraftPlus Restore & Import Guide](./docs/updraftplus-restore-guide.md)
 
 ---
 
