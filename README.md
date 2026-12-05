@@ -229,5 +229,8 @@ flowchart LR
 
 ## 14. Project Acknowledgement
 
-Developed for **G.K. Almirah Works** ([https://gkalmirah.com/](https://gkalmirah.com/)).  
+- **Client:** **Amandeep Dubey** (Owner, G.K. Almirah / GKALMIRAH)  
+- **Client Contact:** `+91 73884 18225`  
+- **Organization:** **G.K. Almirah Works** ([https://gkalmirah.com/](https://gkalmirah.com/))  
+
 Built with WordPress, WooCommerce, Astra, PDF Invoices & Packing Slips (`DOMPDF`), CartFlows, and custom PHP/JavaScript engineering.
