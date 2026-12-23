@@ -15,7 +15,6 @@
 
 Beyond standard storefront and catalog setup, this project implements **custom business workflows, automated post-order PDF invoice generation and email attachment delivery, authenticated SSL SMTP routing, guest-to-account order synchronization, live spatial AR room visualization, custom checkout validation, and integrated operations/lead management** inside a bespoke WordPress/WooCommerce architecture.
 
-> **Protected Archive Notice:** To protect proprietary source code and commercial configuration, the full backup archive ([`UpdraftPlus Backup.zip`](./UpdraftPlus%20Backup.zip)) is stored in this repository via Git LFS as a **password-protected archive**, alongside public technical documentation.
 
 ---
 
@@ -50,6 +49,7 @@ Detailed documentation is available in [`docs/`](./docs/):
 - [Technical Implementation](./docs/technical-implementation.md)
 - [Automated Order PDF & Email Workflow](./docs/order-pdf-workflow.md)
 - [Development Notes & Verification](./docs/development-notes.md)
+- [UpdraftPlus Restore & Import Guide](./docs/updraftplus-restore-guide.md)
 
 ---
 
@@ -217,7 +217,6 @@ flowchart LR
 
 ## 13. Security and Confidentiality
 
-- **Password-Protected Backup Only:** Plaintext PHP source files, `.env`, `wp-config.php`, API keys, and raw SQL database dumps are **excluded** from the Git working tree. The backup archive ([`UpdraftPlus Backup.zip`](./UpdraftPlus%20Backup.zip)) is encrypted with a password.
 - **Application Security Practices Implemented:**
   - AJAX nonce verification (`check_ajax_referer`) and capability checks (`current_user_can`) across admin and public handlers.
   - Strict input sanitization (`sanitize_text_field`, `sanitize_email`, `esc_url_raw`, `wp_unslash`) and context-aware output escaping (`esc_html`, `esc_attr`, `esc_url`).
@@ -229,5 +228,8 @@ flowchart LR
 
 ## 14. Project Acknowledgement
 
-Developed for **G.K. Almirah Works** ([https://gkalmirah.com/](https://gkalmirah.com/)).  
+- **Client:** **Amandeep Dubey** (Owner, G.K. Almirah / GKALMIRAH)  
+- **Client Contact:** `+91 73884 18225`  
+- **Organization:** **G.K. Almirah Works** ([https://gkalmirah.com/](https://gkalmirah.com/))  
+
 Built with WordPress, WooCommerce, Astra, PDF Invoices & Packing Slips (`DOMPDF`), CartFlows, and custom PHP/JavaScript engineering.

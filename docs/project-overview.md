@@ -4,6 +4,8 @@
 
 **G.K. Almirah** ([https://gkalmirah.com/](https://gkalmirah.com/)) is a full-stack e-commerce web application built for an Indian heritage steel furniture manufacturer based in Saurikh, Kannauj, Uttar Pradesh.
 
+- **Client:** Amandeep Dubey (Owner, G.K. Almirah / GKALMIRAH) — `+91 73884 18225`
+
 Rather than relying on an off-the-shelf WooCommerce template, the platform was engineered around a **custom WordPress/Astra child theme (`gkalmirah-theme`)**, a **must-use defensive plugin guard (`gk-plugin-guard.php`)**, custom PHP business modules (`inc/*.php`), custom WooCommerce template overrides (`woocommerce/`), and vanilla ES6+ frontend modules (`assets/js/*.js`).
 
 ---
